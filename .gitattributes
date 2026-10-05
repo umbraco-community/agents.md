@@ -1,0 +1,6 @@
+# Keep line endings stable. The shell script must use LF to run on Linux and macOS.
+* text=auto
+*.md text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+*.ps1 text eol=crlf
