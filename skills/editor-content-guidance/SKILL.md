@@ -1,6 +1,6 @@
 ---
 name: editor-content-guidance
-description: Help Umbraco developers and editors keep content light and current. Covers Document Type and Image Cropper design, text before images and video, content version cleanup settings, finding unused media and outdated pages, inactive members and form data. Use when asked to design or change Document Types, Media Types or Data Types, write editor guidance or property descriptions, set up content version cleanup, audit or clean up content, media or members, or reduce the size of the database or media library.
+description: Help Umbraco developers and editors keep content light and current. Covers Document Type and Image Cropper design, text before images and video, content version cleanup settings, finding unused media and outdated pages, inactive members, and forms and sign-ups that collect data. Use when asked to design or change Document Types, Media Types or Data Types that hold images, video or other media, write editor guidance or property descriptions, add or change a form, newsletter sign-up or other data collection, set up content version cleanup, audit or clean up content, media or members, or reduce the size of the database or media library.
 license: MIT
 compatibility: Umbraco 13 and later. Content version cleanup settings exist in all supported versions. Audits need access to the content, analytics or the backoffice. The agent only reports. People decide what to delete.
 ---
