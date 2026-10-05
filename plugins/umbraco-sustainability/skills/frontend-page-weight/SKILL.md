@@ -28,7 +28,7 @@ Code examples are in [references/images.md](references/images.md) and [reference
 - **Why:** WebP and AVIF give smaller files than JPEG and PNG at the same quality.
 - **Check:** In the Network tab, the image `Content-Type` is `image/webp` (or `image/avif`).
 - **Docs:** [Image optimization](https://docs.umbraco.com/sustainability-best-practices/frontend/image-optimisation)
-- **Note:** `format` is an ImageSharp.Web command, so it works for the formats ImageSharp is set up for. Do not use `format=avif` unless you have confirmed support in the project. AVIF through a CDN or a community package needs a question first (see Always in `AGENTS.md`).
+- **Note:** `format` is an ImageSharp.Web command, so it works for the formats ImageSharp is set up for. Do not use `format=avif` unless you have confirmed support in the project. AVIF through a CDN or a community package needs a question first (see "Always" in the core rules).
 
 ### F3. Lazy load images, iframes and video that are below the fold
 

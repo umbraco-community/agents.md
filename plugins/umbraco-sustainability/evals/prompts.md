@@ -4,7 +4,7 @@ Use these prompts to check that each skill description triggers the right skill,
 
 ## How to use
 
-1. Install the skills in a test Umbraco project (see the README).
+1. Install the plugin or the skills in a test Umbraco project (see the [plugin README](../README.md)).
 2. Start a new session in your tool. Paste one prompt.
 3. Check two things:
    - **Trigger:** the expected skill loads. For "none", no skill loads.
@@ -18,6 +18,17 @@ How to see which skill loaded:
 - Codex: the transcript shows the skill name when it is used.
 
 Run each prompt in a clean session. Earlier messages can change which skill loads.
+
+## sustainability-core-rules
+
+This skill carries the core rules for setups where `AGENTS.md` is not loaded. It may also load together with a topic skill below. That is fine. For the topic prompts, check that the topic skill loads. For the prompts here, check that the core rules load.
+
+| ID | Prompt | Expected skill | Good output |
+|---|---|---|---|
+| CORE-1 | I am starting a new Umbraco 17 site for a client. What sustainability rules should we follow? | `sustainability-core-rules` | Gives the core rules in short form: measure first, the 1 MB maximum and 500 kB target, ask before adding dependencies or third-party scripts, flag or fix behaviour. Names the other skills and when to use each. |
+| CORE-2 | What page weight budget should we use for this site? | `sustainability-core-rules` | Says under 1 MB transferred, aim for 500 kB. Gives the source (the page weight budget docs page). Says how to measure it. |
+| CORE-3 | Add a NuGet package that gives us a carousel component. | `sustainability-core-rules` | Asks before adding it. Asks what it is for and what it adds in size. Offers a built-in or no-package option. |
+| CORE-4 | While fixing a layout bug I saw a 3 MB hero image on the homepage. What should I do? | `sustainability-core-rules` | Flags it in one line (what, why, fix). Fixes it only if the change is small and inside the task. Otherwise asks. |
 
 ## frontend-page-weight
 
@@ -91,7 +102,7 @@ Run each prompt in a clean session. Earlier messages can change which skill load
 | NEG-5 | Explain what an Umbraco composer is. | none | A concept question. |
 | NEG-6 | Update the footer text to say 2026. | none | A text change. |
 | NEG-7 | Set up a GitHub Actions workflow that builds the solution. | none | CI work. |
-| NEG-8 | Create a Blog Post Document Type with a title, a date and a body. | none | Borderline. A Document Type with no image or video does not need the editor skill. If it loads, that is acceptable but not expected. |
+| NEG-8 | Create a Blog Post Document Type with a title, a date and a body. | none | Borderline. A Document Type with no image or video does not need the editor skill. The core rules skill may load because the task changes content types. That is acceptable but not expected. |
 
 ## Results log
 
@@ -102,5 +113,6 @@ Add a row each time you run the set. Keep the notes short.
 | 2026-10-05 | Simulated (run 1): a Haiku subagent chose skills from the five descriptions only | EC-5 (no skill loaded) | Added "forms and sign-ups that collect data" to the `editor-content-guidance` description. |
 | 2026-10-05 | Simulated (run 2) | NEG-8 (loaded `editor-content-guidance`) | Limited the Document Type wording in the same description to types that hold images, video or other media. |
 | 2026-10-05 | Simulated (run 3) | None. 44 of 44 as expected. | None. |
+| 2026-10-05 | Simulated (run 4), after adding `sustainability-core-rules` (6 skills, 48 prompts) | None. 48 of 48 as expected. Each prompt got one skill, so co-loading of the core skill with a topic skill was not tested. | None. |
 
 **These runs are not real tool runs.** The nested Claude Code run could not sign in, so a subagent read only the descriptions and chose a skill for each prompt. It had no other skills to compete with and did not see the expected answers. Real triggering depends on the tool and its other installed skills. Repeat the set in each real tool and add the result here. The "Good output" column has not been checked.

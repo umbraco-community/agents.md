@@ -15,7 +15,7 @@ Examples are in [references/](references/). Read the one that matches your task.
 
 ### B1. Propose website output caching for public pages (Umbraco 17 and later)
 
-- **Do:** If most pages are public and not personalised, propose `Umbraco:CMS:Website:OutputCache:Enabled: true`. Ask before you turn it on (see `AGENTS.md`). Default `ContentDuration` is 10 seconds. Do not use it for pages that depend on the logged-in member.
+- **Do:** If most pages are public and not personalised, propose `Umbraco:CMS:Website:OutputCache:Enabled: true`. Ask before you turn it on (see the core rules). Default `ContentDuration` is 10 seconds. Do not use it for pages that depend on the logged-in member.
 - **Why:** The server stores the finished HTML. It does not run Razor again for each request.
 - **Check:** The setting exists in `appsettings*.json`. On a cached response the `Age` header is present. To see why a page was or was not cached, set the log level for `Umbraco.Cms.Web.Website.Caching` to `Debug` for a short time.
 - **Docs:** [Website output caching](https://docs.umbraco.com/umbraco-cms/develop-with-umbraco/caching/website-output-caching)

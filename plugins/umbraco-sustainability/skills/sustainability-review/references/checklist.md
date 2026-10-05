@@ -14,7 +14,7 @@ Rule IDs: `F` is `frontend-page-weight`, `B` is `backend-efficiency`, `H` is `ho
 | `<img>` or `<iframe>` below the first screen without `loading="lazy"` | F3 |
 | `fonts.googleapis.com`, `fonts.gstatic.com`, other web font hosts | F4 |
 | `<script src="http`, `<iframe src="http`, `<link href="http` (other hosts) | F5 |
-| New analytics, chat, map, social or tag manager script | F5, and ask (see `AGENTS.md`) |
+| New analytics, chat, map, social or tag manager script | F5, and ask (see the core rules) |
 | `autoplay` on `<video>` or in an embed URL | F9 |
 | `.Descendants(`, `.DescendantsOrSelf(`, repeated `.Root()` | B4 |
 | `@inject I*Service` (content, media or member service) | B5 |
@@ -24,7 +24,7 @@ Rule IDs: `F` is `frontend-page-weight`, `B` is `backend-efficiency`, `H` is `ho
 | Look for | Rule |
 |---|---|
 | New `@font-face` with a format other than `woff2`, or many weights | F4 |
-| New library or framework in `package.json` for a small feature | AGENTS.md (ask), F5 |
+| New library or framework in `package.json` for a small feature | Core rules (ask), F5 |
 | Large inline `<style>` blocks added to a layout | F6, "Not rules" in `frontend-page-weight` |
 | New image sprite, or a build step that combines files only to save requests | "Not rules" in `frontend-page-weight` |
 | Missing `prefers-color-scheme`, desktop-first media queries in new CSS | F10 |
@@ -39,7 +39,7 @@ Rule IDs: `F` is `frontend-page-weight`, `B` is `backend-efficiency`, `H` is `ho
 | New `IRecurringBackgroundJob`, `RecurringBackgroundJobBase`, `Timer` or `Task.Delay` loop: check period and server roles | B8 |
 | New static file or response settings: check `Cache-Control` | F7 |
 | New query in a loop (N+1) or a query that loads all content | B4 |
-| New NuGet package in `.csproj` | AGENTS.md (ask), B12 |
+| New NuGet package in `.csproj` | Core rules (ask), B12 |
 
 ## Delivery API clients
 
@@ -72,4 +72,4 @@ Rule IDs: `F` is `frontend-page-weight`, `B` is `backend-efficiency`, `H` is `ho
 
 ## Measurement
 
-If the change affects a page that visitors load, ask for or take a page weight number (see `AGENTS.md`, Checks). Without it, mark size claims `needs measurement`.
+If the change affects a page that visitors load, ask for or take a page weight number (see the core rules, "Checks"). Without it, mark size claims `needs measurement`.

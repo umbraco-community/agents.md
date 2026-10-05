@@ -7,14 +7,14 @@ The [Web Sustainability Guidelines (WSG)](https://w3c.github.io/sustainableweb-w
 | Optimize media to reduce resource use | User Experience Design | F1, F2, F3, F8, F9, E1, E2, E3 |
 | Use optimized web typography | User Experience Design | F4 |
 | Design efficient and streamlined user journeys | User Experience Design | E7 |
-| Audit and test for bugs or issues requiring resolution | User Experience Design | Measurement steps in `AGENTS.md` |
-| Set goals based on performance and energy impact | Web Development | Page weight budget in `AGENTS.md` |
+| Audit and test for bugs or issues requiring resolution | User Experience Design | Measurement steps in the core rules |
+| Set goals based on performance and energy impact | Web Development | Page weight budget in the core rules |
 | Minify and remove unused code | Web Development | F6 |
 | Modularize bandwidth-heavy components | Web Development | F6 note: avoid over-splitting. See "Not rules" in `frontend-page-weight` |
 | Treat third parties the same as first parties | Web Development | F5 |
 | Defer the loading of non-critical resources | Web Development | F3 |
 | Use media queries that support sustainability goals | Web Development | F10 |
-| Use dependencies sparingly and maintain them | Web Development | `AGENTS.md` (ask before adding), B12 |
+| Use dependencies sparingly and maintain them | Web Development | core rules (ask before adding), B12 |
 | Use the latest stable language version | Web Development | B12 |
 | Reduce the number and complexity of database queries | Web Development | B4, B5, B6 |
 | Use sustainable hosting | Hosting, Infrastructure, and Systems | H3 |
