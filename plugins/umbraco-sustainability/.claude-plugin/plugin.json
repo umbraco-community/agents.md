@@ -1,0 +1,12 @@
+{
+  "name": "umbraco-sustainability",
+  "version": "0.1.0",
+  "description": "Sustainability rules and skills for Umbraco projects: page weight, backend efficiency, hosting, editor content, and sustainability review.",
+  "author": {
+    "name": "Umbraco Community",
+    "url": "https://github.com/umbraco-community"
+  },
+  "homepage": "https://github.com/umbraco-community/agents.md",
+  "license": "MIT",
+  "keywords": ["umbraco", "sustainability", "page-weight", "performance", "carbon", "agents"]
+}

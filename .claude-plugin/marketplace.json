@@ -1,0 +1,18 @@
+{
+  "name": "umbraco-community",
+  "description": "Agent plugins for Umbraco projects, from the Umbraco community",
+  "owner": {
+    "name": "Umbraco Community",
+    "url": "https://github.com/umbraco-community"
+  },
+  "plugins": [
+    {
+      "name": "umbraco-sustainability",
+      "source": "./plugins/umbraco-sustainability",
+      "description": "Sustainability rules and skills for Umbraco projects: page weight, backend efficiency, hosting, editor content, and sustainability review.",
+      "version": "0.1.0",
+      "category": "development",
+      "keywords": ["umbraco", "sustainability", "page-weight", "performance"]
+    }
+  ]
+}
